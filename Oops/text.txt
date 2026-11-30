@@ -1,0 +1,10 @@
+1. What is OOPs?
+OOPs stands for Object-Oriented Programming.
+
+It is a programming approach based on Classes and Objects.
+
+OOPs helps us:
+- Organize our code.
+- Reuse code.
+- Make programs easier to manage.
+- Represent real-world things in programming.
