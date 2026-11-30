@@ -1,0 +1,44 @@
+File => Python can be used to perform operation on a file. (read & write date)
+
+
+
+Types of all Files
+1. Text files: .txt, docx, .log etc.
+2. Binary files : .mp4, .mov, .png, .jpeg etc.
+
+
+
+1. File Handling Characters
+Character	    Meaning
+   r	             Read – Opens a file for reading.
+   w	             Write – Opens a file for writing (deletes old data).
+   a	             Append – Adds new data at the end of a file.
+   x	             Create – Creates a new file.
+   t	             Text – Opens a file in text mode (default).
+   b	             Binary – Opens a file in binary mode.
+   +	             Read and Write – Opens a file for both reading and writing.
+
+
+
+
+   2. Combined Binary File Modes
+Mode	   Meaning
+ rb	       Read Binary
+ wb	       Write Binary
+ ab	       Append Binary
+ xb	       Create Binary
+ rb+       	Read and Write Binary
+ wb+       	Write and Read Binary (deletes old data)
+ ab+       	Append and Read Binary
+ xb+       	Create, Read and Write Binary
+
+
+
+
+
+ 3. Difference Between Text File and Binary File
+Text File	                Binary File
+Stores text data	        Stores binary data
+Uses r, w, a	            Uses rb, wb, ab
+Returns str when reading	Returns bytes when reading
+Example: .txt	             Example: .jpg, .mp3, .pdf
